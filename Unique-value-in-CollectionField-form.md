@@ -4,6 +4,7 @@ Sometimes you want to prevent duplication of values within a collection. For exa
   component: "CollectionField",
   name: "contacts",
   label: "Contacts",
+
   formFactory: {
     component: "Factory",
 
@@ -57,5 +58,6 @@ Sometimes you want to prevent duplication of values within a collection. For exa
       ]
     }
   }
+
 }
 ```
