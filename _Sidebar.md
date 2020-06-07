@@ -1,4 +1,4 @@
-# [[Home|Home]]
+- [[Home|Home]]
 
-# [[FAQs|FAQs]]
-## [[Validation|Validation]]
+- [[FAQs|FAQs]]
+  - [[Validation|Validation]]
