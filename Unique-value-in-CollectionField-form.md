@@ -11,7 +11,8 @@ Sometimes you want to prevent duplication of values within a collection. For exa
       component: "Form",
       fields: [
         {
-          // Unique id per item so that duplication is only considered when the id is different
+          // Unique id per item so that duplication is only considered
+          // when the id is different
           name: "id",
           component: "UUIDField",
           label: "Id",
