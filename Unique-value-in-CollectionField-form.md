@@ -41,18 +41,18 @@ Sometimes you want to prevent duplication of values within a collection. For exa
                     {
                       // Only consider duplication when the id doesn't match
                       id: {
-                        $ne: '{{fields.id.value}}'
+                        $ne: "{{fields.id.value}}"
                       }
                     }
-                    { name: '{{fields.firstName.value}}' }
+                    { name: "{{fields.firstName.value}}" }
                   ]
                 }
               }
             }
           },
           error: {
-            field: 'firstName',
-            error: 'must be unique'
+            field: "firstName",
+            error: "must be unique"
           }
         }
       ]
