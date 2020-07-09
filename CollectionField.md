@@ -1,1 +1,2 @@
+- [[Unique value in CollectionField form|Unique value in CollectionField form]]
 - [[Custom Buttons|Custom Buttons]]
