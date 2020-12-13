@@ -1,1 +1,2 @@
 - [[Accessing Nested Components|Accessing Nested Components]] 
+- [[Testing Aggregate Components|Testing Aggregate Components]]
