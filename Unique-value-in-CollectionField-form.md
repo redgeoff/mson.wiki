@@ -34,19 +34,17 @@ Sometimes you want to prevent duplication of values within a collection. For exa
       validators: [
         {
           where: {
-            parent: {
-              value: {
-                $elemMatch: {
-                  $and: [
-                    {
-                      // Only consider duplication when the id doesn't match
-                      id: {
-                        $ne: "{{fields.id.value}}"
-                      }
+            "parent.value": {
+              $elemMatch: {
+                $and: [
+                  {
+                    // Only consider duplication when the id doesn't match
+                    id: {
+                      $ne: "{{fields.id.value}}"
                     }
-                    { name: "{{fields.firstName.value}}" }
-                  ]
-                }
+                  }
+                  { name: "{{fields.firstName.value}}" }
+                ]
               }
             }
           },
