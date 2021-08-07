@@ -4,3 +4,4 @@ Here you'll find the answers to miscellaneous questions about MSON.
 - [[Validation|Validation]]
 - [[Aggregate Components|Aggregate Components]]
 - [[Actions|Actions]]
+- [[Custom JS Components|Custom JS Components]]
