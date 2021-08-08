@@ -26,7 +26,7 @@ const CustomComponent = compile({
 2. A view-layer component for rendering, e.g. one written in React:
 ```js
 import React from 'react';
-import attach from '../../attach';
+import attach from 'mson-react/lib/attach';
 import Typography from '@material-ui/core/Typography';
 
 let ReactCustomComponent = (props) => {
