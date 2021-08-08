@@ -44,3 +44,5 @@ ReactCustomComponent = attach(['name', 'label'])(ReactCustomComponent);
 ```
 
 See [custom-component.js](https://github.com/redgeoff/mson-react/blob/main/src/demo/components/custom-component.js) for a working example in the MSON Demo.
+
+Or, for an example that uses only JavaScript, see [custom-component-js](https://github.com/redgeoff/mson-react/blob/main/src/demo/components/custom-component-js.js).
